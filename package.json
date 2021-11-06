@@ -1,0 +1,29 @@
+{
+  "name": "react-context-api-boilerplate",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@material-ui/core": "^4.9.5",
+    "@material-ui/icons": "^4.9.1",
+    "@material-ui/styles": "^4.9.0",
+    "axios": "^0.19.2",
+    "leaflet": "^1.6.0",
+    "material-ui-phone-number": "^2.2.6",
+    "react": "^16.13.0",
+    "react-animated-slider": "^2.0.0",
+    "react-dom": "^16.13.0",
+    "react-icons": "^3.9.0",
+    "react-leaflet": "^2.6.3",
+    "react-material-ui-form-validator": "^2.0.10",
+    "react-router-dom": "^4.2.2",
+    "react-scripts": "1.1.4",
+    "styled-components": "^5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "build --prod": "REACT_APP_STAGE=prod react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  }
+}
